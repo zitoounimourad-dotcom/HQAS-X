@@ -1,0 +1,2 @@
+# HQAS-X
+quantitative research 
